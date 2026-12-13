@@ -6,7 +6,7 @@ Este repositório reúne um fluxo de empacotamento Android e dois protótipos Py
 
 - `AndroidManifest.xml` e `src/`: entrada e fontes Java usados pelo fluxo de APK.
 - `main.py`: demonstração de janela GLFW/OpenGL (requer `glfw` e PyOpenGL).
-- `mundo.py`: protótipo 2D em Tkinter; no Android, o próprio script tenta iniciar o Termux:X11 no display `:1`.
+- `mundo.py`: protótipo de mundo em blocos feito com Tkinter; no Android, o script tenta iniciar o Termux:X11 no display `:1`.
 - `.github/workflows/build.yml`: fluxo de compilação e empacotamento do APK.
 
 ## APK
