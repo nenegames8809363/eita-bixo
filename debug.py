@@ -1,21 +1,8 @@
-import glfw
-import os
+"""Compatibility launcher for the Python prototype."""
+from pathlib import Path
+import runpy
 
-print("DISPLAY:", os.environ.get("DISPLAY"))
-
-def error_callback(code, description):
-    print(f"GLFW ERROR {code}: {description}")
-
-glfw.set_error_callback(error_callback)
-
-print("Inicializando GLFW...")
-
-result = glfw.init()
-
-print("Resultado:", result)
-
-if result:
-    print("GLFW inicializado!")
-    glfw.terminate()
-else:
-    print("Falha na inicialização!")
+runpy.run_path(
+    str(Path(__file__).resolve().parent / "prototypes" / "debug.py"),
+    run_name="__main__",
+)
